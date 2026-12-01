@@ -6,8 +6,10 @@
 
 ## What I built
 
-(Two or three sentences in your own words: what the program does and where the data lives.)
+This program builds a database that keeps track of data that outlives the program when it closes. The data lives
+inside a database that gets accesed via SQL inside of a C# program. 
 
 ## One thing that surprised me
 
-(One or two sentences.)
+I was suprised that SQL could be used this way, in fact, almost programming language can SQL to interact with 
+databases. I always thought with coding, it's all one language that is used.
